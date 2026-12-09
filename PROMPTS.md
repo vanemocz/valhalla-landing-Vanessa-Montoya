@@ -251,7 +251,6 @@ Mantenimiento
 
 Ejemplos:
 
-
 bash
 git commit -m "feat: add user registration"
 git commit -m "fix: correct login validation"
