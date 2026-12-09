@@ -6,10 +6,247 @@
     <meta name="description" content="Valhalla es una startup de Medellín que audita la calidad y la seguridad del software de pymes latinoamericanas">
     <title>Valhalla - Auditoria de software</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/styles.css">
 
 </head>
 <body>
+
+    <header class="site-header" id="home">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Valhalla, inicio">Valhalla</a>
+
+            <nav class="desktop-nav" aria-label="Navegación principal">
+            <a href="#home">Inicio</a>
+            <a href="#about">Nosotros</a>
+            <a href="#services">Servicios</a>
+            <a href="#faq">Preguntas</a>
+            <a href="#testimonials">Testimonios</a>
+            </nav>
+
+            <details class="mobile-menu">
+            <summary aria-label="Abrir o cerrar menú">
+                <span aria-hidden="true">☰</span> Menú
+            </summary>
+            <nav class="mobile-nav" aria-label="Navegación móvil">
+                <a href="#home">Inicio</a>
+                <a href="#about">Nosotros</a>
+                <a href="#services">Servicios</a>
+                <a href="#faq">Preguntas</a>
+                <a href="#testimonials">Testimonios</a>
+            </nav>
+            </details>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero section" aria-labelledby="hero-title">
+            <div class="hero-glow" aria-hidden="true"></div>
+            <div class="container hero-content">
+            <h1 id="hero-title">
+                <span>Soluciones inteligentes para hacer crecer</span>
+                tu negocio en línea
+            </h1>
+
+            <p class="hero-copy">
+                Auditamos tu código, detectamos riesgos antes de que lleguen a producción
+                y te ayudamos a lanzar software confiable.
+            </p>
+
+            <form class="subscribe-form" action="#faq">
+                <label class="visually-hidden" for="hero-email">Correo electrónico</label>
+                <input id="hero-email" name="email" type="email"
+                    placeholder="Tu correo electrónico" autocomplete="email" required>
+                <button class="button" type="submit">Suscribirme</button>
+            </form>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div class="about-content">
+                <span class="section-label">Nosotros</span>
+                <h2 class="section-title" id="about-title">El mejor lugar para auditar tu software</h2>
+                <p class="section-copy">
+                    Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades
+                    y pasos concretos para corregir.
+                </p>
+                <a class="button" href="#services">Conoce más <span aria-hidden="true">→</span></a>
+                </div>
+
+                <figure class="about-image">
+                <img src="assets/img/developer.png"
+                    alt="Persona programando frente a un computador"
+                    width="720" height="560" loading="lazy">
+                </figure>
+            </div>
+        </section>
+
+        <section class="como-funciona">
+            <div class="container como-funciona__contenido">
+
+                <div class="como-funciona__introduccion">
+                <span class="section-label">Cómo funciona</span>
+
+                <h2 class="section-title">
+                    Acompañamos a equipos en toda Latinoamérica
+                </h2>
+
+                <p class="como-funciona__descripcion">
+                    Startups, agencias y áreas de TI confían en nosotros para
+                    mantener su software sano mientras crecen.
+                </p>
+                </div>
+
+                <div class="como-funciona__lista">
+
+                <article class="como-funciona__item">
+                    <span class="como-funciona__icono" aria-hidden="true"> </span>
+
+                    <div class="como-funciona__texto">
+                    <h3>Publicación</h3>
+                    <p>
+                        Planea, revisa y publica cada versión con controles
+                        de calidad automáticos.
+                    </p>
+                    </div>
+                </article>
+
+                <article class="como-funciona__item">
+                    <span class="como-funciona__icono" aria-hidden="true"> </span>
+
+                    <div class="como-funciona__texto">
+                    <h3>Analítica</h3>
+                    <p>
+                        Mide el rendimiento de tu aplicación y recibe reportes
+                        fáciles de entender.
+                    </p>
+                    </div>
+                </article>
+
+                <article class="como-funciona__item">
+                    <span class="como-funciona__icono" aria-hidden="true"> </span>
+
+                    <div class="como-funciona__texto">
+                    <h3>Acompañamiento</h3>
+                    <p>
+                        Un auditor asignado resuelve tus dudas y revisa contigo
+                        cada hallazgo.
+                    </p>
+                    </div>
+                </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+            <div class="container faq-grid">
+                <div class="faq-list">
+                <span class="section-label">Preguntas frecuentes</span>
+                <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
+
+                <details class="faq-item">
+                    <summary>¿Cómo me registro en el servicio?</summary>
+                    <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Qué debo preparar antes de empezar?</summary>
+                    <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                    <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+                </details>
+                </div>
+
+                <aside class="newsletter" aria-labelledby="newsletter-title">
+                <span class="section-label">Boletín</span>
+                <h2 class="section-title" id="newsletter-title">¿Cómo podemos ayudarte?</h2>
+                <p class="section-copy">
+                    Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+                </p>
+                <form class="subscribe-form" action="#home">
+                    <label class="visually-hidden" for="newsletter-email">Correo electrónico</label>
+                    <input id="newsletter-email" name="email" type="email"
+                        placeholder="nombre@correo.com" autocomplete="email" required>
+                    <button class="button" type="submit">Suscribirme</button>
+                </form>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section testimonials-section" id="testimonials"
+         aria-labelledby="testimonials-title">
+            <div class="container">
+                <span class="section-label">Testimonios</span>
+                <h2 class="section-title" id="testimonials-title">Lo que dicen nuestros clientes</h2>
+
+                <div class="testimonial-track">
+                <article class="testimonial-card" id="testimonial-1" tabindex="-1">
+                    <div class="testimonial-person">
+                    <div class="avatar" aria-hidden="true">AO</div>
+                    <div><h3>Amelia Ortiz</h3><p>Gerente general</p></div>
+                    </div>
+                    <blockquote>
+                    “Encontraron en una semana problemas que llevábamos meses sin ver.
+                    El reporte fue clarísimo.”
+                    </blockquote>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-2" tabindex="-1">
+                    <div class="testimonial-person">
+                    <div class="avatar" aria-hidden="true">JR</div>
+                    <div><h3>Jacobo Restrepo</h3><p>CTO</p></div>
+                    </div>
+                    <blockquote>
+                    “Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                    Ahora auditamos cada trimestre.”
+                    </blockquote>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-3" tabindex="-1">
+                    <div class="testimonial-person">
+                    <div class="avatar" aria-hidden="true">MQ</div>
+                    <div><h3>Mariana Quintero</h3><p>Líder de producto</p></div>
+                    </div>
+                    <blockquote>
+                    “Por fin un reporte técnico que todo el equipo entiende.
+                    Las prioridades quedaron claras desde el día uno.”
+                    </blockquote>
+                </article>
+                </div>
+
+                <nav class="testimonial-indicators" aria-label="Seleccionar testimonio">
+                <a href="#testimonial-1" aria-label="Ir al testimonio de Amelia Ortiz"></a>
+                <a href="#testimonial-2" aria-label="Ir al testimonio de Jacobo Restrepo"></a>
+                <a href="#testimonial-3" aria-label="Ir al testimonio de Mariana Quintero"></a>
+                </nav>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Valhalla. Todos los derechos reservados.</p>
+            <nav aria-label="Navegación del pie de página">
+            <a href="#about">Nosotros</a>
+            <a href="#services">Servicios</a>
+            <a href="#testimonials">Testimonios</a>
+            <a href="#home">Volver arriba ↑</a>
+            </nav>
+        </div>
+    </footer>
+
+    <main>
     
 </body>
 </html>
