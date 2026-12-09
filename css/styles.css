@@ -12,6 +12,8 @@
 
   --radius-pill: 999px;
   --radius-card: 24px;
+
+  --container-width: 1120px;
 }
 
 * {
@@ -200,5 +202,286 @@ input {
 
   .mobile-menu {
     display: none;
+  }
+}
+
+
+/* Hero */
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 570px;
+  text-align: center;
+  isolation: isolate;
+}
+
+.hero-glow {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 18% 30%, rgb(214 249 138 / 13%), transparent 42%),
+    radial-gradient(ellipse at 85% 80%, rgb(214 249 138 / 7%), transparent 35%);
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.hero h1 {
+  margin: 1.2rem 0;
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.hero h1 span {
+  color: var(--color-accent);
+}
+
+.hero-copy {
+  max-width: 650px;
+  margin: 0 auto 2rem;
+  color: var(--color-muted);
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.subscribe-form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1.2rem;
+  border: 1px solid #465064;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.subscribe-form input::placeholder {
+  color: var(--color-muted);
+}
+
+.subscribe-form input:invalid:not(:placeholder-shown) {
+  border-color: var(--color-error);
+}
+
+@media (min-width: 600px) {
+  .subscribe-form {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .subscribe-form input {
+    flex: 1;
+  }
+}
+
+/* About - Nosotros */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.about-content .button {
+  margin-top: 1.5rem;
+}
+
+.about-image {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+
+.about-image img {
+  width: 100%;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+}
+
+@media (min-width: 750px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+/* services - servicios */
+.como-funciona {
+  padding-block: 6rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.como-funciona__contenido {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 5rem;
+}
+
+.como-funciona__introduccion {
+  max-width: 680px;
+}
+
+.como-funciona__introduccion .section-title {
+  max-width: 700px;
+  margin-block: 1.5rem 2rem;
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  line-height: 1.08;
+}
+
+.como-funciona__descripcion {
+  max-width: 620px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.como-funciona__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 1.5rem;
+}
+
+.como-funciona__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.como-funciona__icono {
+  display: grid;
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.como-funciona__texto h3 {
+  margin: 0 0 0.6rem;
+  color: var(--color-text);
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.como-funciona__texto p {
+  max-width: 480px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 850px) {
+  .como-funciona {
+    padding-block: 4rem;
+  }
+
+  .como-funciona__contenido {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .como-funciona__lista {
+    padding-top: 0;
+    gap: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .como-funciona__introduccion .section-title {
+    font-size: 2.25rem;
+  }
+
+  .como-funciona__item {
+    gap: 1rem;
+  }
+
+  .como-funciona__icono {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    font-size: 1.6rem;
+  }
+
+  .como-funciona__texto h3 {
+    font-size: 1.2rem;
+  }
+
+  .como-funciona__texto p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Feq - Preguntas frecuentes */
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+.faq-item {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #30394b;
+}
+
+.faq-item summary {
+  position: relative;
+  padding-right: 2rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 0;
+  color: var(--color-accent);
+  font-size: 1.4rem;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.newsletter {
+  padding: 1rem;
+}
+
+.newsletter .subscribe-form {
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 850px) {
+  .faq-grid {
+    grid-template-columns: 1fr 0.9fr;
+    align-items: start;
+    gap: 4rem;
   }
 }
