@@ -171,7 +171,6 @@
         <section class="section faq-section" id="faq" aria-labelledby="faq-title">
             <div class="container faq-grid">
                 <div class="faq-list">
-                    <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
 
                     <details class="faq-item">
                         <summary>¿Cómo me registro en el servicio?</summary>
@@ -205,60 +204,94 @@
             </div>
         </section>
 
-        <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-title">
+        <section id="testimonials" class="section testimonials-section">
             <div class="container">
-                <span class="section-label">Testimonios</span>
-                <h2 class="section-title" id="testimonials-title">Lo que dicen nuestros clientes</h2>
 
-                <div class="testimonial-track">
-                    <article class="testimonial-card" id="testimonial-1" tabindex="-1">
-                        <div class="testimonial-person">
-                            <div class="avatar" aria-hidden="true">AO</div>
-                            <div>
-                                <h3>Amelia Ortiz</h3>
-                                <p>Gerente general</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            “Encontraron en una semana problemas que llevábamos meses sin ver.
-                            El reporte fue clarísimo.”
-                        </blockquote>
-                    </article>
+                <input class="testimonios-flechas__radio" type="radio" name="testimonio-activo" id="testimonio-1"
+                    checked>
+                <input class="testimonios-flechas__radio" type="radio" name="testimonio-activo" id="testimonio-2">
+                <input class="testimonios-flechas__radio" type="radio" name="testimonio-activo" id="testimonio-3">
 
-                    <article class="testimonial-card" id="testimonial-2" tabindex="-1">
-                        <div class="testimonial-person">
-                            <div class="avatar" aria-hidden="true">JR</div>
-                            <div>
-                                <h3>Jacobo Restrepo</h3>
-                                <p>CTO</p>
-                            </div>
-                        </div>
-                        <blockquote>
-                            “Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
-                            Ahora auditamos cada trimestre.”
-                        </blockquote>
-                    </article>
+                <div class="testimonios-flechas__encabezado">
+                    <div>
+                        <span class="section-label">Testimonios</span>
+                        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                    </div>
 
-                    <article class="testimonial-card" id="testimonial-3" tabindex="-1">
-                        <div class="testimonial-person">
-                            <div class="avatar" aria-hidden="true">MQ</div>
-                            <div>
-                                <h3>Mariana Quintero</h3>
-                                <p>Líder de producto</p>
-                            </div>
+                    <div class="testimonios-flechas__controles">
+
+                        <div class="testimonios-flechas__grupo controles-1">
+                            <label for="testimonio-3" class="flecha flecha--anterior"
+                                aria-label="Ir al testimonio anterior">←</label>
+                            <label for="testimonio-2" class="flecha flecha--siguiente"
+                                aria-label="Ir al siguiente testimonio">→</label>
                         </div>
-                        <blockquote>
-                            “Por fin un reporte técnico que todo el equipo entiende.
-                            Las prioridades quedaron claras desde el día uno.”
-                        </blockquote>
-                    </article>
+
+                        <div class="testimonios-flechas__grupo controles-2">
+                            <label for="testimonio-1" class="flecha flecha--anterior"
+                                aria-label="Ir al testimonio anterior">←</label>
+                            <label for="testimonio-3" class="flecha flecha--siguiente"
+                                aria-label="Ir al siguiente testimonio">→</label>
+                        </div>
+
+                        <div class="testimonios-flechas__grupo controles-3">
+                            <label for="testimonio-2" class="flecha flecha--anterior"
+                                aria-label="Ir al testimonio anterior">←</label>
+                            <label for="testimonio-1" class="flecha flecha--siguiente"
+                                aria-label="Volver al primer testimonio">→</label>
+                        </div>
+
+                    </div>
                 </div>
 
-                <nav class="testimonial-indicators" aria-label="Seleccionar testimonio">
-                    <a href="#testimonial-1" aria-label="Ir al testimonio de Amelia Ortiz"></a>
-                    <a href="#testimonial-2" aria-label="Ir al testimonio de Jacobo Restrepo"></a>
-                    <a href="#testimonial-3" aria-label="Ir al testimonio de Mariana Quintero"></a>
-                </nav>
+                <div class="testimonios-flechas__ventana">
+                    <div class="testimonios-flechas__pista">
+
+                        <article class="testimonio-flecha-card">
+                            <div class="testimonio-flecha-card__persona">
+                                <span class="testimonio-flecha-card__avatar">AO</span>
+                                <div>
+                                    <h3>Amelia Ortiz</h3>
+                                    <p>Gerente general</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                “Encontraron en una semana problemas que llevábamos meses sin ver.
+                                El reporte fue clarísimo.”
+                            </blockquote>
+                        </article>
+
+                        <article class="testimonio-flecha-card">
+                            <div class="testimonio-flecha-card__persona">
+                                <span class="testimonio-flecha-card__avatar">JR</span>
+                                <div>
+                                    <h3>Jacobo Restrepo</h3>
+                                    <p>CTO</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                “Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                                Ahora auditamos cada trimestre.”
+                            </blockquote>
+                        </article>
+
+                        <article class="testimonio-flecha-card">
+                            <div class="testimonio-flecha-card__persona">
+                                <span class="testimonio-flecha-card__avatar">MQ</span>
+                                <div>
+                                    <h3>Mariana Quintero</h3>
+                                    <p>Líder de producto</p>
+                                </div>
+                            </div>
+                            <blockquote>
+                                “Por fin un reporte técnico que todo el equipo entiende.
+                                Las prioridades quedaron claras desde el día uno.”
+                            </blockquote>
+                        </article>
+
+                    </div>
+                </div>
+
             </div>
         </section>
 
